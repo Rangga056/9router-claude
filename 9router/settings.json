@@ -1,0 +1,107 @@
+{
+  "cavemanEnabled": true,
+  "cavemanLevel": "full",
+  "comboStrategies": {
+    "pasukan_gratis": {
+      "fallbackStrategy": "round-robin"
+    }
+  },
+  "ponytailEnabled": true,
+  "providerStrategies": {
+    "github": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "nvidia": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "openrouter": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "ollama": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "byteplus": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "gemini": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 2
+    },
+    "xai": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "kimchi": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "kimi": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    },
+    "antigravity": {
+      "fallbackStrategy": "round-robin",
+      "stickyRoundRobinLimit": 1
+    }
+  },
+  "quotaVisibility": {
+    "antigravity": {
+      "hidden": []
+    }
+  },
+  "fallbackStrategy": "round-robin",
+  "comboStrategy": "round-robin",
+  "capacityAdapter": {
+    "vision": {
+      "enabled": true,
+      "roundRobin": true,
+      "models": [
+        "ag/claude-opus-4-6-thinking",
+        "nvidia/moonshotai/kimi-k2.6",
+        "nvidia/minimaxai/minimax-m3",
+        "gemini/gemini-2.5-flash",
+        "gemini/gemini-2.5-flash-lite",
+        "gemini/gemini-3.1-flash-lite-preview",
+        "gemini/gemini-3.5-flash-lite",
+        "mmf/mimo-auto",
+        "kimi/kimi-for-coding",
+        "kimi/kimi-k2.5",
+        "kimi/kimi-k2.5-thinking",
+        "gh/claude-haiku-4.5",
+        "gh/claude-sonnet-4.5",
+        "ag/gemini-3-flash",
+        "ag/gemini-pro-agent",
+        "ag/claude-sonnet-4-6",
+        "ag/gemini-3.1-pro-low",
+        "ag/gemini-3.5-flash-extra-low",
+        "ag/gemini-3.6-flash-low",
+        "ocg/kimi-k2.6",
+        "ocg/kimi-k2.7-code",
+        "ocg/mimo-v2.5-pro",
+        "ocg/minimax-m3",
+        "ocg/mimo-v2.5",
+        "ocg/qwen3.6-plus",
+        "ocg/qwen3.7-plus"
+      ]
+    },
+    "audioInput": {
+      "enabled": true,
+      "roundRobin": false,
+      "models": []
+    }
+  },
+  "ponytailLevel": "full",
+  "rtkEnabled": true,
+  "providerThinking": {
+    "poolside": {
+      "mode": "xhigh"
+    }
+  },
+  "customPromptEnabled": false,
+  "customPrompt": ""
+}

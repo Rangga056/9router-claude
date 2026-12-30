@@ -1,0 +1,11 @@
+[
+  {
+    "type": "openai-compatible",
+    "name": "Modelloc",
+    "data": {
+      "prefix": "mdloc",
+      "apiType": "chat",
+      "baseUrl": "https://modeloc.com/pool/v1"
+    }
+  }
+]

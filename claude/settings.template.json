@@ -1,0 +1,29 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://127.0.0.1:20128/v1",
+    "ANTHROPIC_AUTH_TOKEN": "<YOUR_9ROUTER_API_KEY>",
+    "ANTHROPIC_DEFAULT_FABLE_MODEL": "ocg/gpt-6-luna[1m]",
+    "ANTHROPIC_DEFAULT_OPUS_MODEL": "ocg/deepseek-v4.1-flash[1m]",
+    "ANTHROPIC_DEFAULT_SONNET_MODEL": "ocg/mimo-v2.6-flash[1m]",
+    "ANTHROPIC_DEFAULT_HAIKU_MODEL": "cc/claude-haiku-4-5-20251001[1m]"
+  },
+  "model": "opus[1m]",
+  "enableWorkflows": true,
+  "enabledPlugins": {
+    "opendesign@opendesign": true
+  },
+  "extraKnownMarketplaces": {
+    "opendesign": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/manalkaff/opendesign.git"
+      }
+    }
+  },
+  "hasCompletedOnboarding": true,
+  "modelSettings": {
+    "claude-depseek": {
+      "autoCompactWindow": 1000000
+    }
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "name": "opencode",
+    "isActive": true,
+    "accessRestricted": false
+  },
+  {
+    "name": "9Remote",
+    "isActive": true,
+    "accessRestricted": false
+  }
+]

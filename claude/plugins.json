@@ -1,0 +1,13 @@
+{
+  "marketplaces": {
+    "opendesign": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/manalkaff/opendesign.git"
+      }
+    }
+  },
+  "plugins": {
+    "opendesign@opendesign": true
+  }
+}

@@ -1,0 +1,8 @@
+# Never commit live secrets or local state
+data.sqlite*
+*.db
+.env
+.credentials.json
+auth/
+logs/
+node_modules/

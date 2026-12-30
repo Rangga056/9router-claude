@@ -1,0 +1,177 @@
+[
+  {
+    "name": "Combo",
+    "kind": null,
+    "models": [
+      "bzl/auto:free",
+      "ps/poolside/laguna-s-2.1",
+      "af/anthropic/claude-3.7-sonnet",
+      "af/moonshot/kimi-k2.6",
+      "ps/poolside/laguna-xs-2.1",
+      "af/google/gemini-2.5-flash",
+      "oc/deepseek-v4-flash-free",
+      "oc/minimax-m3-free",
+      "ds/deepseek-v4-pro",
+      "nvidia/minimaxai/minimax-m3",
+      "nvidia/deepseek-ai/deepseek-v4-flash",
+      "xai/grok-code-fast-1",
+      "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+      "kimi/kimi-for-coding",
+      "ag/gemini-3-flash-agent",
+      "kimi/kimi-for-coding-highspeed",
+      "qd/qmodel_latest",
+      "ag/gemini-3.5-flash-low",
+      "ag/gemini-3.5-flash-extra-low",
+      "gemini/gemini-3.1-pro-preview",
+      "ag/gemini-3.1-pro-low",
+      "gemini/gemini-3.1-flash-lite-preview",
+      "oc/nemotron-3-ultra-free",
+      "oc/mimo-v2.5-free",
+      "oc/qwen3.6-plus-free",
+      "mmf/mimo-auto",
+      "gh/claude-haiku-4.5",
+      "gh/claude-opus-4.5",
+      "gh/claude-opus-4.6",
+      "gh/claude-opus-4.7",
+      "gh/claude-sonnet-4.5",
+      "gh/gemini-2.5-pro",
+      "gh/claude-sonnet-4.6",
+      "gh/gemini-3-flash-preview",
+      "gh/gemini-3.1-pro-preview",
+      "gh/gpt-5.2",
+      "gh/goldeneye-free-auto",
+      "gh/gpt-5.2-codex",
+      "gh/gpt-5.3-codex",
+      "gh/gpt-5.4-mini",
+      "gh/gpt-5.4",
+      "gemini/gemini-2.5-flash",
+      "gemini/gemini-2.5-flash-lite",
+      "gemini/gemini-2.5-pro",
+      "ag/claude-opus-4-6-thinking",
+      "ag/claude-sonnet-4-6",
+      "ag/gemini-3-flash",
+      "ag/gemini-pro-agent",
+      "ag/gpt-oss-120b-medium",
+      "ds/deepseek-chat",
+      "ds/deepseek-reasoner",
+      "ds/deepseek-v4-flash",
+      "ds/deepseek-v4-pro-max",
+      "ds/deepseek-v4-pro-none",
+      "nvidia/deepseek-ai/deepseek-v4-pro",
+      "nvidia/z-ai/glm-5.2",
+      "nvidia/moonshotai/kimi-k2.6",
+      "nvidia/minimaxai/minimax-m2.7",
+      "openrouter/google/gemma-4-31b-it:free",
+      "openrouter/cohere/north-mini-code:free",
+      "openrouter/google/gemma-4-26b-a4b-it:free",
+      "openrouter/google/lyria-3-pro-preview",
+      "openrouter/nvidia/nemotron-3-nano-30b-a3b:free",
+      "openrouter/nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "openrouter/google/lyria-3-clip-preview",
+      "openrouter/nvidia/nemotron-3-super-120b-a12b:free",
+      "openrouter/poolside/laguna-m.1:free",
+      "openrouter/poolside/laguna-xs-2.1:free",
+      "openrouter/nvidia/nemotron-3-ultra-550b-a55b:free",
+      "openrouter/qwen/qwen3-coder:free",
+      "openrouter/qwen/qwen3-next-80b-a3b-instruct:free",
+      "openrouter/tencent/hy3:free",
+      "ollama/glm-4.7-flash",
+      "ollama/minimax-m2.5",
+      "ollama/glm-5",
+      "ollama/gpt-oss:120b",
+      "ollama/kimi-k2.5",
+      "ollama/minimax-m3",
+      "ollama/qwen3.5",
+      "bpm/glm-4-7-251222",
+      "bpm/gpt-oss-120b-250805",
+      "bpm/kimi-k2-thinking-251104",
+      "bpm/seed-2-0-lite-260228",
+      "bpm/seed-2-0-code-preview-260328",
+      "bpm/seed-2-0-mini-260215",
+      "bpm/seed-2-0-pro-260328",
+      "kimi/kimi-k2.5",
+      "kimi/kimi-k2.5-thinking",
+      "kimi/kimi-k2.6",
+      "kimi/kimi-k2.7-code",
+      "kimi/kimi-k2.7-code-highspeed",
+      "kimi/kimi-k3",
+      "kimi/k3",
+      "kimi/kimi-latest",
+      "xai/grok-3",
+      "xai/grok-4",
+      "xai/grok-4-fast-reasoning",
+      "oc/big-pickle",
+      "oc/laguna-s-2.1-free",
+      "oc/ling-3.0-flash-free",
+      "oc/north-mini-code-free"
+    ]
+  },
+  {
+    "name": "claude-9router",
+    "kind": null,
+    "models": [
+      "ocg/deepseek-v4.1-flash"
+    ]
+  },
+  {
+    "name": "claude-Deepseek-v4.1Flash",
+    "kind": null,
+    "models": [
+      "ocg/deepseek-v4.1-flash"
+    ]
+  },
+  {
+    "name": "claude-Gemini-4-Argon",
+    "kind": null,
+    "models": [
+      "ocg/gemini-4-argon"
+    ]
+  },
+  {
+    "name": "claude-claude",
+    "kind": null,
+    "models": [
+      "ocg/deepseek-v4.1-flash"
+    ]
+  },
+  {
+    "name": "claude-depseek",
+    "kind": null,
+    "models": [
+      "ocg/deepseek-v4.1-flash"
+    ]
+  },
+  {
+    "name": "claude-free",
+    "kind": null,
+    "models": [
+      "ocg/beam-free"
+    ]
+  },
+  {
+    "name": "claude-hy4",
+    "kind": null,
+    "models": [
+      "ocg/hy4"
+    ]
+  },
+  {
+    "name": "claude-opencode",
+    "kind": null,
+    "models": [
+      "ocg/deepseek-v4.1-flash"
+    ]
+  },
+  {
+    "name": "pasukan_gratis",
+    "kind": null,
+    "models": [
+      "ps/poolside/laguna-s-2.1",
+      "oc/deepseek-v4-flash-free",
+      "qd/dfmodel",
+      "ps/poolside/laguna-xs-2.1",
+      "nvidia/deepseek-ai/deepseek-v4-flash",
+      "ds/deepseek-v4-flash"
+    ]
+  }
+]

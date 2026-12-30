@@ -1,0 +1,135 @@
+[
+  {
+    "provider": "antigravity",
+    "authType": "oauth",
+    "name": "account-1",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "api-airforce",
+    "authType": "apikey",
+    "name": "airfoce",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "bazaarlink",
+    "authType": "apikey",
+    "name": "bazaar",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "byteplus",
+    "authType": "apikey",
+    "name": "9router",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "deepseek",
+    "authType": "apikey",
+    "name": "9router",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "gemini",
+    "authType": "apikey",
+    "name": "9routgemini",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "gemini",
+    "authType": "apikey",
+    "name": "GeminiApiKey",
+    "priority": 2,
+    "isActive": false
+  },
+  {
+    "provider": "github",
+    "authType": "oauth",
+    "name": "github-account",
+    "priority": 1,
+    "isActive": false
+  },
+  {
+    "provider": "kimi",
+    "authType": "oauth",
+    "name": "Account 1",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "nvidia",
+    "authType": "apikey",
+    "name": "9router",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "ollama",
+    "authType": "apikey",
+    "name": "9router",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "opencode-go",
+    "authType": "apikey",
+    "name": "opencodego 9router 2nd",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "opencode-go",
+    "authType": "apikey",
+    "name": "opencodego 9router",
+    "priority": 2,
+    "isActive": false
+  },
+  {
+    "provider": "openrouter",
+    "authType": "apikey",
+    "name": "9router",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "poolside",
+    "authType": "apikey",
+    "name": "poolside3",
+    "priority": 1,
+    "isActive": true
+  },
+  {
+    "provider": "poolside",
+    "authType": "apikey",
+    "name": "poolside2",
+    "priority": 2,
+    "isActive": true
+  },
+  {
+    "provider": "poolside",
+    "authType": "apikey",
+    "name": "poolside",
+    "priority": 3,
+    "isActive": true
+  },
+  {
+    "provider": "qoder",
+    "authType": "oauth",
+    "name": "account-18",
+    "priority": 1,
+    "isActive": false
+  },
+  {
+    "provider": "xai",
+    "authType": "oauth",
+    "name": "account-19",
+    "priority": 1,
+    "isActive": true
+  }
+]
