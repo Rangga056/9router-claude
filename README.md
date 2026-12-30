@@ -135,6 +135,35 @@ Open a new terminal after `setx`. `ANTHROPIC_API_KEY` was also set in user env o
 
 ---
 
+## Part 5 — Backup / restore Claude chats & session state
+
+Claude Desktop (on 3P / 9Router) stores everything locally. Scripts in `scripts/` copy it to another machine.
+
+- `scripts/backup-claude-chats.ps1` — run on the **source** PC. Copies:
+  - `~/.claude` → `<Dest>\dot-claude` (transcripts in `projects\*\*.jsonl`, sessions, settings, plugins; excludes `cache`, `downloads`, `tmp`, `telemetry`)
+  - `~/.claude.json` → `<Dest>\dot-claude.json` (MCP servers, project list)
+  - `%LOCALAPPDATA%\Claude-3p` → `<Dest>\Claude-3p` (chats, sidebar, pins, working dirs); excludes secrets/auth/reset files: `ccd-session-secrets`, `plugin-mcp-auth`, `plugin-mcp`, `Cache`, `Code Cache`, `GPUCache`, `DawnGraphiteCache`, `DawnWebGPUCache`, `link-key`, `ccd-environment-config.json`, `cowork-enabled-cli-ops.json`, `host-creds-*.json`, `reset-app-data`, `Cookies`, `Cookies-journal` (locked browser cookie store, not needed)
+  - Default `Dest`: `C:\Users\User-6\RanggaRepo\claude-chat-export`
+  - `-Push` commits + pushes if `Dest` is a git repo; `-StopClaude` kills Claude Desktop first (close Claude Desktop manually before running from a normal PowerShell window for cleanest copy).
+
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File .\scripts\backup-claude-chats.ps1
+  ```
+
+- `scripts/restore-claude-chats.ps1` — run on the **target** PC after installing Claude Desktop + 9router and quitting Claude Desktop (no sign-out):
+  1. Copies `dot-claude` → `~/.claude`, `dot-claude.json` → `~/.claude.json`
+  2. Deletes existing `%LOCALAPPDATA%\Claude-3p` (asks first; `-Force` skips prompt) and restores from export
+  3. Start 9router, launch Claude Desktop, re-auth plugin/MCP servers that ask
+  4. Keep project folder paths identical (e.g. `finata`, `kfc-apps`, `RanggaRepo`) — Claude Code maps each `.jsonl` folder to the project's absolute path; different username/drive keeps transcripts on disk but sidebar may not map them.
+
+  ```powershell
+  powershell -ExecutionPolicy Bypass -File .\scripts\restore-claude-chats.ps1 -Source D:\claude-chat-export
+  ```
+
+  Verify: in Code tab, project groups and past sessions open with full history; `git ls-files` in a backup repo shows `dot-claude/projects/.../*.jsonl` and `Claude-3p/claude-code-sessions/...`.
+
+> **Security:** transcripts contain raw prompts, code snippets and tool output, and `.claude\settings.json` / `.claude.json` contain live tokens. If you push an export to GitHub, the repo **must be private**. The export folder is local-only in this repo (not tracked).
+
 ## Troubleshooting
 
 - **Connection refused / ECONNREFUSED** — 9router not running. Start `9router` in another terminal.
